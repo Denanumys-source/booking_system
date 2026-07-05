@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<head>
+    <title>Деталі відгука</title>
+</head>
+<body>
+<h1><a href="{% url 'core:home' %}">Дім</a></h1>
+</br>
+<h1>{{review.username}}</h1>
+<h1>{{review.text}}</h1>
+<h1>Оцінка {{review.rating}}</h1>
+<h1>{{review.created_at}}</h1>
+<br>
+
+</body>

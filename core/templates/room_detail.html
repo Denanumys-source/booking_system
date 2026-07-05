@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<head>
+    <title>Деталі відгука</title>
+</head>
+<body>
+<h1><a href="{% url 'core:home' %}">Дім</a></h1>
+</br>
+<h1> Номер: {{ room.number }}</h1>
+<h1>Категорія: {{ room.room_category.name }}</h1>
+<h1>{{room.created_at}}</h1>
+<br>
+
+</body>

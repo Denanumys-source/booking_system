@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<head>
+    <title>Усі кімнати</title>
+</head>
+<body>
+    <h1><a href="{% url 'core:home' %}">Дім</a></h1>
+    <input>Введіть </input>
+    {% for r in rooms %}
+        <div>
+            <a href="{% url 'core:room_detail' r.pk %}"
+            <h1>{{r.number}}</h1>
+            </a>
+        </div>
+    {% endfor %}
+
+
+</body>
